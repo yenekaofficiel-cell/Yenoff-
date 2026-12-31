@@ -1,3 +1,4 @@
+
 name: yenoff
 description: Application de series et drames verticaux par Yeneka Officiel.
 publish_to: 'none'
@@ -11,8 +12,9 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   video_player: ^2.9.2
+  youtube_player_iframe: ^6.0.4
 
-dev_dependencies:youtube_player_iframe: ^6.0.4
+dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
@@ -21,6 +23,4 @@ flutter:
   uses-material-design: true
   assets:
     - assets/videos/
-
-
 
